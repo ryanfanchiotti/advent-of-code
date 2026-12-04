@@ -1,4 +1,5 @@
-### Advent of Code Solutions
+## advent of code
 
-- programs generally take input from stdin
-- example: `runhaskell Part1.hs < Input1.txt`
+- programs take input from stdin unless otherwise listed
+- ex: prog < input.txt
+- structure is year/day
