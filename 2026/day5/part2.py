@@ -1,5 +1,4 @@
 import sys
-import itertools
 
 def stdin_lines():
     return [l.rstrip('\n') for l in sys.stdin]
