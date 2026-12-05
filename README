@@ -1,5 +1,5 @@
-## advent of code
+advent of code
 
 - programs take input from stdin unless otherwise listed
-- ex: prog < input.txt
+- ex: `program < input.txt`
 - structure is year/day
